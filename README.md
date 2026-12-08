@@ -2,7 +2,7 @@
 <p align="center"><strong>Full Stack Developer · Fachinformatiker für Anwendungsentwicklung – Ausbildung 2027</strong></p>
 <p align="center">Marrakesch, Marokko</p>
 <p align="center">
-  <a href="https://adam-charaq-portfolio.vercel.app"><img src="https://img.shields.io/badge/Entwicklerportfolio-17365D?style=for-the-badge&logo=vercel&logoColor=white" alt="Entwicklerportfolio"></a>
+  <a href="https://adam-charaq-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-17365D?style=for-the-badge" alt="Entwicklerportfolio"></a>
   <a href="https://www.linkedin.com/in/adam-charaq-10b1453aa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
