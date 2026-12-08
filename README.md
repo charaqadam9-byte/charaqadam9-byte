@@ -27,7 +27,7 @@ Eigenständig entwickelte Plattform zur Suche und Verwaltung von Restaurants im 
 
 ### Bitszone – E-Commerce-Plattform
 
-Webanwendung für Computer und IT-Zubehör.
+Gemeinsam im Zweierteam entwickelte E-Commerce-Webanwendung für Computer und IT-Zubehör.
 
 - Produktkatalog mit Such- und Filterfunktionen
 - Warenkorb, Bestellprozesse und Kundenbereich
